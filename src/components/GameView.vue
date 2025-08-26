@@ -11,14 +11,13 @@ onMounted(() => {
 
   script.onload = () => {
     (window as any).Godot({
-      canvas: canvas,
-      wasmUrl: "/Juego-cartas/memory-match.wasm",
-      mainPackUrl: "/Juego-cartas/memory-match.pck",
-      locale: "es",
-      forceArrayBuffer: true
-    })
-      .then((engine: any) => engine.start())
-      .catch((err: any) => console.error("Error inicializando Godot:", err));
+  canvas: canvas,
+  wasmUrl: "/Juego-cartas/memory-match.wasm",
+  mainPackUrl: "/Juego-cartas/memory-match.pck",
+  locale: "es",
+  forceArrayBuffer: true
+})
+  .catch((err: any) => console.error("Error inicializando Godot:", err));
   };
 });
 </script>
